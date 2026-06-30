@@ -1,0 +1,6 @@
+{
+  "Name": "UIBank_Application_TestAutomation_Project",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "UiBank_LoanApplication.xaml"
+}

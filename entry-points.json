@@ -1,0 +1,91 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "1511fca7-380d-413f-ba5d-e4d427ba082a",
+      "type": "process"
+    },
+    {
+      "filePath": "UiBank_LoanApplication.xaml",
+      "uniqueId": "dcf8e505-1d37-4857-97c8-e7ba049876f5",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "LoanEmail": {
+            "type": "string",
+            "x-default-expression": "\"Uipath@gmail.com\"",
+            "default": "Uipath@gmail.com"
+          },
+          "LoanAmount": {
+            "type": "string",
+            "x-default-expression": "\"120000\"",
+            "default": "120000"
+          },
+          "LoanTerm": {
+            "type": "string",
+            "x-default-expression": "\"5\"",
+            "default": "5"
+          },
+          "LoanIncome": {
+            "type": "string",
+            "x-default-expression": "\"30000\"",
+            "default": "30000"
+          },
+          "LoanAge": {
+            "type": "string",
+            "x-default-expression": "\"35\"",
+            "default": "35"
+          },
+          "LoanGranted": {
+            "type": "string",
+            "x-default-expression": "\"No\"",
+            "default": "No"
+          },
+          "LoanRate": {
+            "type": "string",
+            "x-default-expression": "\"\"",
+            "default": ""
+          },
+          "ExpectedMessage": {
+            "type": "string",
+            "x-default-expression": "\"Sorry, at this time you have not been approved for a loan.\"",
+            "default": "Sorry, at this time you have not been approved for a loan."
+          },
+          "TestCaseID": {
+            "type": "string",
+            "x-default-expression": "\"TC001\"",
+            "default": "TC001"
+          },
+          "Scenario": {
+            "type": "string",
+            "x-default-expression": "\"Valid Login\"",
+            "default": "Valid Login"
+          },
+          "Username": {
+            "type": "string",
+            "x-default-expression": "\"schinthala@tsp.tech\"",
+            "default": "schinthala@tsp.tech"
+          },
+          "Password": {
+            "type": "string",
+            "x-default-expression": "\"Kingshand@7236\"",
+            "default": "Kingshand@7236"
+          },
+          "ExpectedResult": {
+            "type": "string",
+            "x-default-expression": "\"Success\"",
+            "default": "Success"
+          },
+          "Execute": {
+            "type": "string",
+            "x-default-expression": "\"Y\"",
+            "default": "Y"
+          }
+        },
+        "required": []
+      }
+    }
+  ]
+}
